@@ -21,7 +21,7 @@
     "@nestjs/core": "^5.5.0",
     "@nestjs/microservices": "^5.5.0",
     "@nestjs/testing": "^5.5.0",
-    "@nestjs/websockets": "^5.5.0",
+    "@nestjs/websockets": "^12.6.3",
     "class-transformer": "^0.2.0",
     "class-validator": "^0.9.1",
     "nest-router": "^1.0.8",
